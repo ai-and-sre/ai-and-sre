@@ -19,9 +19,18 @@
 <img src="./assets/repos.svg" alt="Featured repositories" width="100%" />
 
 <table>
-<tr><td align="center" width="50%"><a href="https://github.com/ai-and-sre/protonvpn-proxy"><img src="./assets/cards/pin-protonvpn-proxy.svg" alt="protonvpn-proxy" /></a></td><td align="center" width="50%"><a href="https://github.com/ai-and-sre/net-benchmark"><img src="./assets/cards/pin-net-benchmark.svg" alt="net-benchmark" /></a></td></tr>
-<tr><td align="center" width="50%"><a href="https://github.com/ai-and-sre/ClaudeBar"><img src="./assets/cards/pin-ClaudeBar.svg" alt="ClaudeBar" /></a></td><td align="center" width="50%"><a href="https://github.com/ai-and-sre/controlhub-feedback"><img src="./assets/cards/pin-controlhub-feedback.svg" alt="controlhub-feedback" /></a></td></tr>
-<tr><td align="center" width="50%"><a href="https://github.com/ai-and-sre/apple-containers-extension"><img src="./assets/cards/pin-apple-containers-extension.svg" alt="apple-containers-extension" /></a></td><td align="center" width="50%"><a href="https://github.com/ai-and-sre/oxcrypt"><img src="./assets/cards/pin-oxcrypt.svg" alt="oxcrypt" /></a></td></tr>
+<tr>
+  <td align="center" width="50%"><a href="https://github.com/ai-and-sre/the-guild-and-the-redcell"><img src="./assets/cards/pin-guild-and-redcell.svg" alt="guild-and-redcell (Public) — Multi-agent orchestration pairing Gemini builders with read-only Claude Opus reviewers, scoped Bifrost MCP access, and a JS comic guide. JS · Prompts/Skills · MCP · Routing." /></a></td>
+  <td align="center" width="50%"><img src="./assets/cards/pin-ai-agents-shared-memory.svg" alt="ai-agents-shared-memory (Private) — GitOps long-term memory daemon, MCP server, and VS Code extension (memd) with SQLite FTS5/vector search, ULID merges, and AES-256-GCM. Rust · SQLite/Vector · GitHub Actions." /></td>
+</tr>
+<tr>
+  <td align="center" width="50%"><img src="./assets/cards/pin-ai-team-platform-control-plane.svg" alt="ai-team-platform-management-control-plane (Private) — Declarative GitOps control plane for Bifrost MCP &amp; LLM gateways: CEL routing, Virtual Keys, token/USD caps, guardrails &amp; usage portal. GitOps · Python · Docker · GitHub Actions." /></td>
+  <td align="center" width="50%"><img src="./assets/cards/pin-modern-dns-server-platform.svg" alt="modern-dns-server-platform (Private) — Leaderless multi-master DNS/DoT/DoH/DoH3 and DNSCrypt v2 platform with Distroless core, Caddy :443 HA, and Corrosion CRDT sync. Rust · Corrosion CRDT · Caddy." /></td>
+</tr>
+<tr>
+  <td align="center" width="50%"><img src="./assets/cards/pin-razer-cooler-macos.svg" alt="razer-cooler control for macos (Private) — Zero-sudo launchd daemon, Ratatui TUI, and Swift 6 menu bar app driving Razer Cooling Pads from 44+ live 1 Hz Apple Silicon sensors. Rust · Swift 6 · macOS IOKit/SMC." /></td>
+  <td align="center" width="50%"><img src="./assets/cards/pin-ai-security-cam-parser.svg" alt="ai-security-cam-video-event-parser (Private) — Distributed VideoToolbox pipeline slicing NAS clips into 3×3 sheets for Gemini VLM indexing into pgvector, ntfy alerts &amp; Rust Safari UI. Rust · Zsh · Python · Gemini · pgvector." /></td>
+</tr>
 </table>
 
 <img src="./assets/stats.svg" alt="GitHub stats" width="100%" />
